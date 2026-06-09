@@ -39,7 +39,7 @@ zcash_keys = { version = "0.12", features = [
 ] }
 zcash_note_encryption = "0.4"
 zcash_primitives = "0.26"
-zcash_proofs = "0.26"
+zcash_proofs = "0.28"
 zcash_protocol = "0.7"
 zcash_transparent = "0.6"
 
